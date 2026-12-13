@@ -23,7 +23,7 @@ import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # -------------------- Configuration --------------------
-TELEGRAM_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
+TELEGRAM_TOKEN = "8185569150:AAF-S_obxCLycr8Yv4HhG3TE2LJKXRgXJss"
 if not TELEGRAM_TOKEN:
     print("ERROR: TELEGRAM_BOT_TOKEN environment variable not set.")
     sys.exit(1)
